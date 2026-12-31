@@ -4,7 +4,7 @@
 
 This project combines two parallel tracks:
 1. **Structural research** — testing what is actually true about how the Voynich text is built, using statistics and three independent transcriptions (plus comparisons against real Latin recipes).
-2. **A rule-based HTML reader** — a mechanical translator (https://github.com/sevenismsevenism/voynich-research/blob/main/new/voynich_translator_no_images.html) that turns those structural rules into readable English using placeholder meanings.
+2. **A rule-based HTML reader** — a mechanical translator ([voynich translator](https://htmlpreview.github.io/?https://github.com/sevenismsevenism/voynich-research/blob/4ce8a360c29176e7ff60a3ad850e5f20a51326f3/new/voynich_translator.html)) that turns those structural rules into readable English using placeholder meanings.
 
 ---
 
